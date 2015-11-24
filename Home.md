@@ -1,1 +1,1 @@
-Welcome to the churchmanual wiki!
+Welcome to the Church Manual wiki!
