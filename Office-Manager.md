@@ -88,3 +88,8 @@
 11. Building issues (rental): Derek Lynton; (maintenance): Elroy Pierre
 12. Any other Ministries, see list on tack board next to your computer
 13. Piano tuning: Klavierhaus (2x a year or when needed/requested)
+
+## Files:
+
+[Daily Office Tasks](https://github.com/adventhope/churchmanual/files/43240/Office.Daily.Tasks.docx)
+[Vendor Contact List](https://github.com/adventhope/churchmanual/files/43241/Vendor_Conctact_List.pdf)
