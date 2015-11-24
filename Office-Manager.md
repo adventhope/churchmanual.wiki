@@ -92,4 +92,5 @@
 ## Files:
 
 [Daily Office Tasks](https://github.com/adventhope/churchmanual/files/43240/Office.Daily.Tasks.docx)
+
 [Vendor Contact List](https://github.com/adventhope/churchmanual/files/43241/Vendor_Conctact_List.pdf)
