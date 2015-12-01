@@ -45,7 +45,7 @@
 10. Make sure announcement board by lady’s restroom is updated and clean.
 11. Make sure posters in kiosk are updated.
 
-## Monthly: (SOME ARE REPEATED ABOVE)
+## Monthly:
 3. Enter debit card transactions.
 4. Make sure monthly vendors are coming (Western Pest – 2x/month; ConEdison – last week of the month – if they miss, call in meter reading).
 5. Create Board Meeting Packet.
