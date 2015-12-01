@@ -1,5 +1,5 @@
 ##Introduction
-The Children's Sabbath School Teacher is responsible to the Sabbath School division leader and relates closely with the children, their parents, and others on the leadership team.  Their mission is to help children know God, to hear God’s Word, and to respond appropriately to it.
+The Children's Sabbath School Teacher is responsible to the Sabbath School division leader and relates closely with children, their parents, and others on the leadership team.  Their mission is to help children know God, hear God’s Word, and to respond appropriately to it.
 
 #Responsibilities
 The Sabbath School teacher has the following responsibilities:
