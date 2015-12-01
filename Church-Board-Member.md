@@ -70,8 +70,4 @@ Advent Hope operates in harmony with the policies of the latest edition of the S
 Advent Hope is a part of the local conference of Seventh-day Adventists, and as such, operates in harmony with the policies of the conference. Our real property, the church building and all church equipment and furnishings, are held in the name of the local Association of Seventh-day Adventists. The conference and the Association are, in turn, governed by the local conference constituency, of which the members of Advent Hope are members.
 
 ### Final Responsibility
-In the final analysis, it is the responsibility of each board member to review all operations of
-the Advent Hope Church Board and to act on behalf of all the members. Given
-such an important assignment, their dedication to the church and this position is extremely
-important. As each member votes on issues that affect Advent Hope, its personnel, and all of its outreach,
-they should do so knowing that the Holy Spirit is ready to guide them.
+In the final analysis, it is the responsibility of each board member to review all operations of the Advent Hope Church Board and to act on behalf of all the members. Given such an important assignment, their dedication to the church and this position is extremely important. As each member votes on issues that affect Advent Hope, its personnel, and all of its outreach, they should do so knowing that the Holy Spirit is ready to guide them.
