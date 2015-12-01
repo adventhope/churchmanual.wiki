@@ -1,4 +1,4 @@
-Welcome to the Church Manual wiki!
+Welcome to the Church Manual wiki! This site was set up as living documentation of the organization, policies, and ministry positions at Church of the Advent Hope.  Click on the links below, or select your desired page from dropdown list to the right.
 
 ##Church Ministry Positions:
 * [[Adult Sabbath School Teacher]]
