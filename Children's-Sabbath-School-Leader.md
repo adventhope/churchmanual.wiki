@@ -17,15 +17,15 @@ The Leader coordinates and delegates the following aspects of Children's Sabbath
 
 ###Screening Volunteers
 * Evaluates written applications with the children’s coordinator.
-* Interviews promising volunteers and helps match their spiritual gift with a ministry need in the division.
-* Allows nobody to work with children who has not successfully completed the volunteer ministry information form and been approved by the screening committee.
+* Interviews promising volunteers and helps match their spiritual gifts with a ministry need in the division.
+* Allows no one to work with children who has not successfully completed the volunteer ministry information form and been approved by the screening committee.
 
 ###Leading and Teaching
 * Encourages both children and volunteers to pursue personal prayer life.
 * Looks for opportunities to invite children to accept Jesus; leads them through the steps to Jesus in age-appropriate ways.
 * Mentors ministry team members by demonstrating ministry functions, giving clear directions, verbalizing expectations, and affirming their efforts.
 * Mentors a promising assistant leader for future leadership.
-* Sets a standard for classroom management and Sabbath School programming--and expects assistants to maintain that standard so teaching will be seamless.
+* Sets a standard for classroom management and Sabbath School programming and expects assistants to maintain that standard so teaching will be seamless.
 
 ###Selecting Children’s Curriculum
 * Places orders with the Sabbath School secretary for Seventh-day Adventist Sabbath School materials, published by the General Conference.
