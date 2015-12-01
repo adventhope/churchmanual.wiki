@@ -2,6 +2,9 @@ Welcome to the Church Manual wiki! This site was set up as living documentation 
 
 ##Church Ministry Positions:
 * [[Adult Sabbath School Teacher]]
+* [[Children's Church Leader]]
+* [[Children's Sabbath School Leader]]
+* [[Children's Sabbath School Teacher]]
 * [[Collegiate Ministries Coordinator]]
 * [[Connect Team Leader]]
 * [[Communication Representative]]
