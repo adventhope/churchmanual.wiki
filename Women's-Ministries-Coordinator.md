@@ -8,7 +8,7 @@ Women are an influential force in the church. They cradle the future and shape t
 
 Women’s needs and concerns include (but are not limited to) women living balanced lifestyles, considering responsibilities within the multiple roles of home, work, husband’s work, children, church, and society; women and finances; women and self-esteem; women and decision-making; conflict resolution, and time-management.
 
-## Duties of the Women’s Ministries Leader
+# Duties of the Women’s Ministries Leader
 The major tasks of the women’s ministries leader include the following:
 
 1. _**Chair the women’s ministries committee**_. This responsibility is essential to the success of women’s ministries. The chair functions as a facilitator, encouraging the evolution of ideas and plans that produce efforts toward maximizing our church’s mission. The chair assembles the agenda, moderates discussion, and encourages group cohesion through personal sharing, prayer, and fellowship.
