@@ -23,8 +23,7 @@ The Sabbath School teacher has the following responsibilities:
 * Fills in where needed in an emergency.
 * Supports the leader and other teachers.
 * Accepts responsibility for one or more aspect of Sabbath School ministry, such as:
-  * _Record keeping:_ Maintaining and updating student card files; recording visitor
-information and attendance.
+  * _Record keeping:_ Maintaining and updating student card files; recording visitor information and attendance.
   * _Welcoming ministry:_ Greeting kids at the door and helping them feel at home.
   * _Mail ministry:_ Sending absent member postcards or birthday cards.
   * _Hospitality ministry:_ Providing weekly snacks and organizing food for class potlucks and socials.
