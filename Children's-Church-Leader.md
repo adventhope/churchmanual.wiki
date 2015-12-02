@@ -1,10 +1,10 @@
 ##Introduction
-The Children's Church Leader is responsible to the children’s ministries coordinator and relates closely with the church pastor, Sabbath School Coordinator, and [[Family Ministries Coordinator]]. Their mission is t nurture the spiritual growth of children, teach them about Jesus love, and inspire them to share what they’ve learned. 
+The Children's Church Leader is responsible to the children’s ministries coordinator and relates closely with the church pastor, Sabbath School Coordinator, and [[Family Ministries Coordinator]]. Their mission is to nurture the spiritual growth of children, teach them about Jesus' love, and inspire them to share what they’ve learned. 
 
 #Responsibilities
 The children’s church leader has the following responsibilities:
 * Organization and administration.
-* Delegates ministry responsibilities to volunteers
+* Delegates ministry responsibilities to volunteers.
 * Leads in children’s church each month. 
 * Keeps an updated file of current students.
 
@@ -15,8 +15,8 @@ The leader delegates and assigns the following tasks:
 * _Hospitality ministry:_ Organizing refreshments, involving parents on a rotating basis.
 * _Family visitation ministry:_ Organizing home visits by staff.
 * _Music ministry:_ Choosing songs and leading the singing, involving students in special music.
-* _Support teachers:_ Provides one friendly teen or adult per five students who help kids participate, but doe not teach.
-* _Custodial:_ Setting up chairs, banners, tables after Sabbath School.
+* _Support teachers:_ Provides one friendly teen or adult per five students who help kids participate, but do not teach.
+* _Custodial:_ Setting up chairs, banners, and tables after Sabbath School.
 * Holds staff accountable for follow-through on their roles.
 
 ###Screening Volunteers
