@@ -6,8 +6,7 @@ The responsibilities of the Religious Liberty Leader are described below:
 
 1. _**Subscribe to Liberty magazine**_. This is one resource for staying up to date on religious liberty issues.
 
-2. _**Communication**_. The Leader should report good and bad news through church newsletters, the church
-bulletin, and in a report during the personal ministries time. They can act as the eyes and ears for conference and union public affairs and religious liberty directors by bringing significant items to their attention.
+2. _**Communication**_. The Leader should report good and bad news through church newsletters, the church bulletin, and in a report during the personal ministries time. They can act as the eyes and ears for conference and union public affairs and religious liberty directors by bringing significant items to their attention.
 
 3. _**Get acquainted with public officials**_. Knowing the state or provincial government leaders and national legislators from your area can be helpful. The Leader should look for opportunities to host forums and discussions with local leaders, UN officials, etc. 
 
