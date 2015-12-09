@@ -6,11 +6,11 @@ As they enter their service, the board member should know that the church assume
 
 1. That they accept this responsibility willingly. Only willing members can effectively perform the services that will be necessary.
 
-2. That they are a loyal and faithful member of Advent Hope.
+1. That they are a loyal and faithful member of Advent Hope.
 
-3. That they are faithful in their stewardship responsibilities in terms of time, talent, and financial means.
+5. That they are faithful in their stewardship responsibilities in terms of time, talent, and financial means.
 
-4. That they will seek the Lord for divine guidance and courage to make necessary decisions.
+8. That they will seek the Lord for divine guidance and courage to make necessary decisions.
 
 5. That they will be both ethical and professional in handling the information and decisions they will confront. The board member should be loyal to God, loyal to the pastor and elected leaders, and loyal to the members.
 
