@@ -50,12 +50,16 @@ Below is a detailed outline of a deacon responsibilities during the Sabbath serv
 
 
 4. **2nd Service**:
-  * Make sure TV in Mother's room is turned on.
-  * During potluck week, assist the Potluck team in setting up the tables and chairs.
+
+ Ushers: 
   * Take up position by the entrance of the Sanctuary.
   * Greet and usher individuals to their seats.
   * Count the number of people in attendance.
   * Input the count in the Service data form using the kiosk or text the count to the Head Deacon.
+
+ Helpers: 
+  * Make sure TV in Mother's room is turned on.
+  * During potluck week, assist the Potluck team in setting up the tables and chairs. 
   * Collect the tithes and offering.
   * Assist the Treasury team in organizing the tithes and offering.
   * After the service, walk the aisles and remove/discard bulletins from the pews.
