@@ -84,3 +84,5 @@ Below is a detailed outline of a deacon responsibilities during the Sabbath serv
   * Remove tables and table cloths from sanctuary.
   * Clean Communion trays.
   * Place remaining bread and juice in a ziplock bag.
+
+# Deacon's Process on Sabbath
