@@ -12,10 +12,8 @@ The responsibilities of a deacon includes the following:
 
 4. _**Visits**_. They will join with the pastor and elders in visiting church members.
 
-5. _**Assisting with the baptismal ceremony**_. The traditional roles for this service are
-described below.  
-  * _The deacons will_:  Prepare and fill the pool, assist male candidates, and do the physical labor related to the service.  
-  * _The deaconesses will_: Prepare the robes for all who are participating, assist female candidates, and launder and store robes, towels, etc., after the ceremony.
+5. _**Assisting with the baptismal ceremony**_.
+  Prepare and fill the pool, assist male candidates, and do the physical labor related to the service. Prepare the robes for all who are participating, assist candidates, and launder and store robes, towels, etc., after the ceremony.
 
 6. _**Assisting with the communion service**_.
   Provide the physical arrangements, such as placing the communion table. Place the towels, basins and water in the appropriate rooms for use in the foot washing. Dispense water and basins for the men during foot washing, giving particular attention to visitors, new members, and the aged.
