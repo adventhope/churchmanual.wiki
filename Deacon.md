@@ -52,8 +52,9 @@ Below is a detailed outline of a deacon responsibilities during the Sabbath serv
 4. **2nd Service**:
 
  Ushers: 
-  * Take up position by the entrance of the Sanctuary.
-  * Greet and usher individuals to their seats.
+  * Take up position by the entrance of the Sanctuary by 11:15
+  * Cheerfully greet and usher individuals to their seats.
+  * Be prepared to assist in any special circumstances that take place within the sanctuary during the service. 
   * Count the number of people in attendance.
   * Input the count in the Service data form using the kiosk or text the count to the Head Deacon.
 
@@ -67,6 +68,7 @@ Below is a detailed outline of a deacon responsibilities during the Sabbath serv
   * Turn off the TV in the Mother's room.
   * Turn off all heating/cooling units in the Sanctuary, Lobby, and rooms in the basement.
   * Close the doors to the church.
+  * Be prepared to assist in any special circumstances that take place throughout the building during the service. 
 
 5. **Communion Service**:
   * Set up the bread and juice using the cups and place them on communion trays with covers.
