@@ -8,7 +8,7 @@ The responsibilities of a deacon includes the following:
 
 2. _**Upkeep of church property**_. They will take responsibility for the care and upkeep of church property, including the oversight or actual doing of janitorial work, repairs, grounds maintenance, interior decorating and small renovations.
 
-3. _**Security**_. They will care for the security of those in attendance at church activities, always vigilant for the comfort and safety of all persons. This includes opening the church building before meetings and locking the facility at the conclusion of activities.
+3. _**Security**_. They will care for the security of those in attendance at church activities, always vigilant for the comfort and safety of all persons. This includes opening the church building before meetings and locking the facility at the conclusion of activities. They will be prepared to contact the authorities when necessary in case of security concerns. 
 
 4. _**Visits**_. They will join with the pastor and elders in visiting church members.
 
@@ -85,4 +85,7 @@ Below is a detailed outline of a deacon responsibilities during the Sabbath serv
   * Clean Communion trays.
   * Place remaining bread and juice in a ziplock bag.
 
-# Deacon's Process on Sabbath
+# Additional Deacon responsibilities 
+  * When it snows arrive early and help shovel snow and keep foyer clean
+  *
+  
