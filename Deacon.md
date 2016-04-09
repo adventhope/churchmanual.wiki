@@ -1,5 +1,5 @@
 ## Introduction
-While in many instances the work of the deacon and deaconess overlap, distinctions will be described. Though deacons have traditionally been men and deaconesses have been women, in some Adventist churches today both men and women serve in both roles. We derive both English titles from the same New Testament Greek word.
+The New Testament word translated as "deacon" literally means "servant". The work of the deacon then, is to serve the church, by helping to facilitate the programs and activities through efforts . . . often behind the scenes.  
 
 # Duties of the Deacon
 The responsibilities of a deacon includes the following:
